@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Simona + Antonie, 12. 6. 2027</title>
+<meta name="description" content="Svatba ve Villa Fresco, 12. června 2027. Tady nám dáte vědět, jestli přijedete.">
+<meta property="og:title" content="Simona + Antonie, 12. 6. 2027">
+<meta property="og:description" content="Svatba ve Villa Fresco. Dejte nám vědět, jestli přijedete.">
+<meta name="theme-color" content="#F1EEEC">
+<link rel="icon" href="../assets/ikona.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Spectral';font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/spectral-latin-ext-300-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Spectral';font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/spectral-latin-300-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/spectral-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/spectral-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/karla-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/karla-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Karla';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/karla-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Karla';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/karla-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+body{margin:0;background:#F1EEEC}
+a{color:#414C1B}a:hover{color:#7A5C6B}
+.rsvp{display:grid;gap:30px;text-align:left}
+.rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.rsvp legend,.rsvp .pole>span{display:block;padding:0;margin-bottom:10px;font:var(--lf)}
+.rsvp .dva{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px}
+.rsvp input[type=text],.rsvp textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:18px;color:inherit;background:var(--field,transparent);border:0;border-bottom:1.5px solid var(--line);border-radius:0;padding:10px var(--px,0);min-height:48px}
+.rsvp .volby{display:flex;flex-wrap:wrap;gap:10px}
+.rsvp .volby label{position:relative;display:flex;align-items:center;justify-content:center;min-width:14px;min-height:46px;padding:0 18px;border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer}
+.rsvp .volby input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.rsvp .volby label:has(input:checked){background:var(--on);border-color:var(--on);color:var(--onink)}
+.rsvp :focus-visible,.rsvp label:has(:focus-visible){outline:2px solid var(--on);outline-offset:3px}
+.rsvp button{font:var(--bf);color:var(--onink);background:var(--on);border:0;border-radius:var(--r);min-height:54px;padding:0 34px;cursor:pointer;justify-self:start}
+.rsvp:has([value=ne]:checked) .jen-ano{display:none}
+.rsvp-stav{margin:0;min-height:1.5em}
+@media (max-width:480px){.rsvp .volby{gap:7px}.rsvp .volby label{padding:0 14px}}
+.uv{display:grid;grid-template-columns:7fr 5fr;min-height:820px}
+.st{display:grid;grid-template-columns:1fr 90px 1fr;align-items:center;min-height:118px;font:400 27px/1.3 'Spectral',serif}
+.st svg{width:100%;height:118px;display:block}
+.st>:first-child{text-align:right}
+.dvoj{display:grid;grid-template-columns:5fr 7fr;gap:48px 80px}
+@media (max-width:860px){.uv,.dvoj{grid-template-columns:1fr}.uv .kr{order:2;min-height:440px}.st{font-size:22px;grid-template-columns:1fr 70px 1.2fr}}
+</style>
+</head>
+<body>
+<div style="background: #F1EEEC; color: #414C1B; font-family: 'Karla', 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.75">
+<header class="uv">
+<div class="kr" style="position: relative; overflow: hidden"><svg role="img" aria-label="Větev s listy a fialovými květy v dřevěné misce" viewBox="0 0 740 820" preserveAspectRatio="xMidYMax slice" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect y="706" width="740" height="114" fill="#DCC39D"></rect><path d="M330 660C290 430 300 210 560 90" fill="none" stroke="#7B5B37" stroke-width="5" stroke-linecap="round"></path><path transform="translate(313 458) rotate(-126)" d="M0 0C28 -18 69 -14 92 0C65 12 28 14 0 0z" fill="#8E9C6C"></path><path transform="translate(315 430) rotate(-29)" d="M0 0C27 -18 66 -14 88 0C62 12 27 14 0 0z" fill="#414C1B"></path><path transform="translate(318 402) rotate(-130)" d="M0 0C30 -18 75 -14 101 0C70 12 30 14 0 0z" fill="#7E8C52"></path><path transform="translate(322 375) rotate(-40)" d="M0 0C23 -18 58 -14 78 0C55 12 23 14 0 0z" fill="#7E8C52"></path><path transform="translate(328 349) rotate(-121)" d="M0 0C26 -18 65 -14 86 0C60 12 26 14 0 0z" fill="#7E8C52"></path><path transform="translate(336 323) rotate(-23)" d="M0 0C22 -18 54 -14 73 0C51 12 22 14 0 0z" fill="#66743B"></path><path transform="translate(346 297) rotate(-122)" d="M0 0C25 -18 62 -14 82 0C57 12 25 14 0 0z" fill="#414C1B"></path><path transform="translate(357 273) rotate(-14)" d="M0 0C20 -18 51 -14 67 0C47 12 20 14 0 0z" fill="#414C1B"></path><path transform="translate(370 249) rotate(-98)" d="M0 0C20 -18 49 -14 65 0C46 12 20 14 0 0z" fill="#8E9C6C"></path><path transform="translate(386 226) rotate(-10)" d="M0 0C25 -18 62 -14 83 0C58 12 25 14 0 0z" fill="#7E8C52"></path><path transform="translate(403 204) rotate(-100)" d="M0 0C26 -18 65 -14 87 0C61 12 26 14 0 0z" fill="#7E8C52"></path><path transform="translate(423 182) rotate(6)" d="M0 0C23 -18 57 -14 76 0C53 12 23 14 0 0z" fill="#66743B"></path><path transform="translate(445 162) rotate(-95)" d="M0 0C19 -18 46 -14 62 0C43 12 19 14 0 0z" fill="#66743B"></path><path transform="translate(470 142) rotate(9)" d="M0 0C19 -18 48 -14 64 0C45 12 19 14 0 0z" fill="#7E8C52"></path><path transform="translate(497 124) rotate(-84)" d="M0 0C23 -18 58 -14 78 0C54 12 23 14 0 0z" fill="#7E8C52"></path><path transform="translate(527 106) rotate(17)" d="M0 0C19 -18 49 -14 65 0C45 12 19 14 0 0z" fill="#8E9C6C"></path><path transform="translate(560 90) rotate(-25)" d="M0 0C20 -18 50 -14 67 0C47 12 20 14 0 0z" fill="#7E8C52"></path><path d="M322 660C240 560 170 480 96 452" fill="none" stroke="#7B5B37" stroke-width="3.5" stroke-linecap="round"></path><path transform="translate(251 576) rotate(-170)" d="M0 0C23 -13 58 -10 77 0C54 9 23 10 0 0z" fill="#66743B"></path><path transform="translate(231 555) rotate(-96)" d="M0 0C16 -13 40 -10 54 0C37 9 16 10 0 0z" fill="#66743B"></path><path transform="translate(212 534) rotate(-174)" d="M0 0C22 -13 55 -10 73 0C51 9 22 10 0 0z" fill="#66743B"></path><path transform="translate(192 516) rotate(-95)" d="M0 0C15 -13 37 -10 49 0C35 9 15 10 0 0z" fill="#7E8C52"></path><path transform="translate(173 499) rotate(-184)" d="M0 0C17 -13 43 -10 57 0C40 9 17 10 0 0z" fill="#66743B"></path><path transform="translate(154 484) rotate(-89)" d="M0 0C16 -13 40 -10 53 0C37 9 16 10 0 0z" fill="#7E8C52"></path><path transform="translate(135 471) rotate(-186)" d="M0 0C13 -13 33 -10 44 0C31 9 13 10 0 0z" fill="#8E9C6C"></path><path transform="translate(115 461) rotate(-108)" d="M0 0C15 -13 37 -10 50 0C35 9 15 10 0 0z" fill="#7E8C52"></path><path transform="translate(96 452) rotate(-159)" d="M0 0C16 -13 39 -10 52 0C36 9 16 10 0 0z" fill="#8E9C6C"></path><path d="M338 660C380 560 420 500 500 470" fill="none" stroke="#66743B" stroke-width="3" stroke-linecap="round"></path><ellipse transform="translate(500 470) rotate(10) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(500 470) rotate(70) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(500 470) rotate(130) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(500 470) rotate(190) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(500 470) rotate(250) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(500 470) rotate(310) translate(35 0)" rx="34" ry="22" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><circle cx="500" cy="470" r="12" fill="#E3CDAA"></circle><path d="M334 660C350 590 370 560 400 560" fill="none" stroke="#66743B" stroke-width="3" stroke-linecap="round"></path><ellipse transform="translate(404 572) rotate(34) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(404 572) rotate(94) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(404 572) rotate(154) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(404 572) rotate(214) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(404 572) rotate(274) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(404 572) rotate(334) translate(25 0)" rx="24" ry="16" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><circle cx="404" cy="572" r="9" fill="#E3CDAA"></circle><ellipse transform="translate(196 496) rotate(20) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(196 496) rotate(80) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(196 496) rotate(140) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(196 496) rotate(200) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(196 496) rotate(260) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(196 496) rotate(320) translate(17 0)" rx="16" ry="11" fill="#C5AEB9" stroke="#F1EEEC" stroke-width="1.5"></ellipse><circle cx="196" cy="496" r="6" fill="#E3CDAA"></circle><path d="M170 652H500C500 700 440 722 335 722S170 700 170 652z" fill="#B98F62"></path><ellipse cx="335" cy="652" rx="165" ry="15" fill="#8A6742"></ellipse></svg></div>
+<div style="padding: 88px clamp(24px, 5vw, 72px) 72px; display: flex; flex-direction: column; justify-content: space-between; gap: 64px; background: #E6E2DC">
+<p style="margin: 0; font-family: 'Spectral', serif; font-size: 24px; line-height: 1.5">12. 6. 2027<br>Villa Fresco</p>
+<h1 style="margin: 0; font-family: 'Spectral', serif; font-weight: 300; font-size: clamp(56px, 6.4vw, 88px); line-height: 1.22">Simona<br>+<br>Antonie</h1>
+<div><p style="margin: 0 0 28px; max-width: 320px">Bereme se. Budeme moc rády, když u toho budete s námi.</p>
+<a href="#prijdu" style="display: inline-flex; align-items: center; min-height: 48px; border-bottom: 1.5px solid #7A5C6B; color: #6B4E5D; font-size: 19px; text-decoration: none">Potvrdit účast</a></div>
+</div>
+</header>
+<section style="padding: 150px 24px 130px">
+<h2 style="margin: 0; text-align: center; font-family: 'Spectral', serif; font-weight: 300; font-size: clamp(34px, 4vw, 48px); line-height: 1.3">Den poroste takhle</h2>
+<p style="margin: 14px auto 64px; text-align: center; max-width: 380px">Zatím hodně nanečisto, časy ještě doladíme.</p>
+<div style="max-width: 760px; margin: 0 auto">
+<div class="st"><span>10–11 h</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><path transform="translate(44 66) rotate(-150)" d="M0 0C11 -9 28 -7 38 0C27 6 11 7 0 0z" fill="#8E9C6C"></path></svg><span>Příjezd</span></div>
+<div class="st"><span>12 h</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><ellipse transform="translate(45 59) rotate(0) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(60) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(120) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(180) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(240) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(300) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><circle cx="45" cy="59" r="6" fill="#E3CDAA"></circle></svg><span>Obřad</span></div>
+<div class="st"><span>13 h</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><path transform="translate(46 66) rotate(-30)" d="M0 0C11 -9 28 -7 38 0C27 6 11 7 0 0z" fill="#66743B"></path></svg><span>Oběd</span></div>
+<div class="st"><span>potom</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><path transform="translate(44 66) rotate(-150)" d="M0 0C11 -9 28 -7 38 0C27 6 11 7 0 0z" fill="#8E9C6C"></path></svg><span>Poobědová siesta</span></div>
+<div class="st"><span>odpoledne</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><path transform="translate(46 66) rotate(-30)" d="M0 0C11 -9 28 -7 38 0C27 6 11 7 0 0z" fill="#66743B"></path></svg><span>Hry</span></div>
+<div class="st"><span>18 h</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><path transform="translate(44 66) rotate(-150)" d="M0 0C11 -9 28 -7 38 0C27 6 11 7 0 0z" fill="#8E9C6C"></path></svg><span>Grilování a večeře</span></div>
+<div class="st"><span>večer</span><svg aria-hidden="true" viewBox="0 0 90 118" preserveAspectRatio="none"><path d="M45 0C40 40 50 78 45 118" fill="none" stroke="#66743B" stroke-width="2.5"></path><ellipse transform="translate(45 59) rotate(0) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(60) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(120) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(180) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(240) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><ellipse transform="translate(45 59) rotate(300) translate(16 0)" rx="15" ry="10" fill="#987989" stroke="#F1EEEC" stroke-width="1.5"></ellipse><circle cx="45" cy="59" r="6" fill="#E3CDAA"></circle></svg><span>Party</span></div>
+</div>
+</section>
+<section style="background: #DDE1CF; padding: 0">
+<div class="dvoj" style="max-width: 1280px; margin: 0 auto; align-items: stretch; gap: 0">
+<img src="../assets/foto-mauve.jpg" alt="Simona a Antonie se smějí v den zásnub" style="display: block; width: 100%; height: 100%; min-height: 420px; max-height: 760px; object-fit: cover; object-position: 50% 30%">
+<div style="padding: 96px clamp(24px, 8vw, 120px); display: flex; flex-direction: column; justify-content: center; gap: 64px">
+<div><h2 style="margin: 0 0 14px; font-family: 'Spectral', serif; font-weight: 300; font-size: 34px; line-height: 1.3">Místo</h2><p style="margin: 0 0 10px; max-width: 440px">Villa Fresco, Čeradice nad Loučnou 1, 534 01. Z Pardubic 20 minut, z Hradce Králové půl hodiny, z Prahy hodina po D11 (exit Dašice).</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Fresco+%C4%8Ceradice+nad+Lou%C4%8Dnou+1" style="display: inline-block; padding: 10px 0">Otevřít mapu</a></div>
+<div><h2 style="margin: 0 0 14px; font-family: 'Spectral', serif; font-weight: 300; font-size: 34px; line-height: 1.3">Dary</h2><p style="margin: 0; max-width: 440px">Nejvíc nás potěší, že přijedete. Pokud nám chcete něco dát, budeme rády za peníze na rodinu, dům, líbánky a tak dál.</p></div>
+</div></div>
+</section>
+<section id="prijdu" style="padding: 140px 24px 150px">
+<div class="dvoj" style="max-width: 1080px; margin: 0 auto">
+<div><h2 style="margin: 0 0 18px; font-family: 'Spectral', serif; font-weight: 300; font-size: clamp(40px, 5vw, 60px); line-height: 1.2">Přijedete?</h2><p style="margin: 0; max-width: 280px">Každý dospělý prosím vyplní formulář sám za sebe.</p></div>
+<div style="--line: #A3959C; --on: #6B4E5D; --onink: #F7F4F2; --r: 2px; --lf: 400 21px/1.3 'Spectral', serif; --bf: 500 17px/1 'Karla', sans-serif"><form class="rsvp" data-rsvp>
+<div class="dva">
+<label class="pole"><span>Jméno</span><input type="text" name="jmeno" autocomplete="given-name" maxlength="80" required></label>
+<label class="pole"><span>Příjmení</span><input type="text" name="prijmeni" autocomplete="family-name" maxlength="80" required></label>
+</div>
+<fieldset><legend>Účast</legend><div class="volby">
+<label><input type="radio" name="ucast" value="ano" required>Ano, přijedu</label>
+<label><input type="radio" name="ucast" value="ne">Bohužel nemůžu</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kolik dětí vezmete s sebou</legend><div class="volby">
+<label><input type="radio" name="deti" value="0" checked>0</label>
+<label><input type="radio" name="deti" value="1">1</label>
+<label><input type="radio" name="deti" value="2">2</label>
+<label><input type="radio" name="deti" value="3">3</label>
+<label><input type="radio" name="deti" value="4">4</label>
+<label><input type="radio" name="deti" value="5">5</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kde budete spát</legend><div class="volby">
+<label><input type="radio" name="spani" value="postel">V posteli</label>
+<label><input type="radio" name="spani" value="stan">Ve vlastním stanu</label>
+<label><input type="radio" name="spani" value="nespim">Nezůstanu na noc</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Jídlo</legend><div class="volby">
+<label><input type="radio" name="jidlo" value="vse" checked>Jím všechno</label>
+<label><input type="radio" name="jidlo" value="vegetarian">Vegetariánsky</label>
+</div></fieldset>
+<label class="pole jen-ano"><span>Alergie (vaše i dětí)</span><textarea name="alergie" rows="2" maxlength="1000"></textarea></label>
+<button type="submit">Odeslat odpověď</button>
+<p class="rsvp-stav" role="status"></p>
+</form></div>
+</div></section>
+</div>
+<script src="../assets/formular.js" defer></script>
+</body>
+</html>
