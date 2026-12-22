@@ -1,6 +1,6 @@
 # Svatební web Simona + Antonie
 
-Statický web, žádný build. `index.html` je rozcestník deseti návrhů, každý návrh má svoji složku.
+Statický web, žádný build. `index.html` je rozcestník dvaceti návrhů, každý návrh má svoji složku.
 
 ## Až bude vybráno
 Obsah `index.html` nahraďte přesměrováním na vybraný návrh, například:

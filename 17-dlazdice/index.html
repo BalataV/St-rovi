@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Simona + Antonie, 12. 6. 2027</title>
+<meta name="description" content="Svatba ve Villa Fresco, 12. června 2027. Tady nám dáte vědět, jestli přijedete.">
+<meta property="og:title" content="Simona + Antonie, 12. 6. 2027">
+<meta property="og:description" content="Svatba ve Villa Fresco. Dejte nám vědět, jestli přijedete.">
+<meta name="theme-color" content="#F5EFE3">
+<link rel="icon" href="../assets/ikona.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Forum';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/forum-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Forum';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/forum-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/mulish-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/mulish-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/mulish-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/mulish-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+body{margin:0;background:#F5EFE3}
+a{color:#414C1B}a:hover{color:#7A5C6B}
+.rsvp{display:grid;gap:30px;text-align:left}
+.rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.rsvp legend,.rsvp .pole>span{display:block;padding:0;margin-bottom:10px;font:var(--lf)}
+.rsvp .dva{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px}
+.rsvp input[type=text],.rsvp textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:18px;color:inherit;background:var(--field,transparent);border:0;border-bottom:1.5px solid var(--line);border-radius:0;padding:10px var(--px,0);min-height:48px}
+.rsvp .volby{display:flex;flex-wrap:wrap;gap:10px}
+.rsvp .volby label{position:relative;display:flex;align-items:center;justify-content:center;min-width:14px;min-height:46px;padding:0 18px;border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer}
+.rsvp .volby input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.rsvp .volby label:has(input:checked){background:var(--on);border-color:var(--on);color:var(--onink)}
+.rsvp :focus-visible,.rsvp label:has(:focus-visible){outline:2px solid var(--on);outline-offset:3px}
+.rsvp button{font:var(--bf);color:var(--onink);background:var(--on);border:0;border-radius:var(--r);min-height:54px;padding:0 34px;cursor:pointer;justify-self:start}
+.rsvp:has([value=ne]:checked) .jen-ano{display:none}
+.rsvp-stav{margin:0;min-height:1.5em}
+@media (max-width:480px){.rsvp .volby{gap:7px}.rsvp .volby label{padding:0 14px}}
+.dl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:dense;gap:5px;background:#FBF7EE;padding:5px}
+.dl>*{min-width:0;box-sizing:border-box}
+.dl svg{display:block;width:100%;height:auto;aspect-ratio:1}
+.v{grid-column:span 2;grid-row:span 2;position:relative}
+.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.jm{grid-column:span 3;grid-row:span 2;display:flex;flex-direction:column;justify-content:center;padding:4% 7%;background:#F5EFE3}
+.c{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:12%;font:400 clamp(21px,2.1vw,29px)/1.1 Forum,serif}
+.dv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:56px 72px}
+.mo{display:none}
+@media (max-width:760px){.mo{display:block}.dl{grid-template-columns:repeat(4,minmax(0,1fr))}.jm{grid-column:1/-1;grid-row:auto;padding:34px 20px;order:-1}.c{grid-column:span 2;aspect-ratio:2/1;font-size:25px;padding:8%}}
+</style>
+</head>
+<body>
+<div style="background: #F5EFE3; color: #414C1B; font-family: Mulish, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.7">
+<header class="dl">
+<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 0H50A50 50 0 0 1 0 50zM100 0V50A50 50 0 0 1 50 0zM100 100H50A50 50 0 0 1 100 50zM0 100V50A50 50 0 0 1 50 100z" fill="#987989"></path><circle cx="50" cy="50" r="13" fill="#414C1B"></circle></svg><div class="jm"><h1 style="margin: 0; font-family: Forum, serif; font-weight: 400; font-size: clamp(58px, 7.6vw, 112px); line-height: 0.95; letter-spacing: -0.02em">Simona<br><span style="white-space: nowrap">+ Antonie</span></h1><p style="margin: 20px 0 0; font-family: Forum, serif; font-size: 27px; line-height: 1.3">12. června 2027, Villa Fresco</p></div><div class="v"><img src="../assets/f-kopce.jpg" alt="Simona a Antonie nad krajinou s kopci" style="object-position: 50% 88%"></div>
+<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#E9D6B5"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#66743B"></path><path d="M50 22L78 50L50 78L22 50z" fill="#F5EFE3"></path><circle cx="50" cy="50" r="8" fill="#E9D6B5"></circle></svg>
+<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#D8DDC6"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#66743B"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#B98F62"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 50A25 25 0 0 1 50 50zM50 50A25 25 0 0 1 100 50zM0 100A25 25 0 0 1 50 100zM50 100A25 25 0 0 1 100 100z" fill="#B98F62"></path><path d="M12 50A13 13 0 0 1 38 50zM62 50A13 13 0 0 1 88 50zM12 100A13 13 0 0 1 38 100zM62 100A13 13 0 0 1 88 100z" fill="#E9D6B5"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#B4BF98"></rect><path d="M0 0H50A50 50 0 0 1 0 50zM100 0V50A50 50 0 0 1 50 0zM100 100H50A50 50 0 0 1 100 50zM0 100V50A50 50 0 0 1 50 100z" fill="#F5EFE3"></path><circle cx="50" cy="50" r="13" fill="#7A5C6B"></circle></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#C5AEB9"></path><path d="M50 22L78 50L50 78L22 50z" fill="#7A5C6B"></path><circle cx="50" cy="50" r="8" fill="#F5EFE3"></circle></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#7A5C6B"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#F5EFE3"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#E9D6B5"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#E8E4E3"></rect><path d="M0 50A25 25 0 0 1 50 50zM50 50A25 25 0 0 1 100 50zM0 100A25 25 0 0 1 50 100zM50 100A25 25 0 0 1 100 100z" fill="#8E9C6C"></path><path d="M12 50A13 13 0 0 1 38 50zM62 50A13 13 0 0 1 88 50zM12 100A13 13 0 0 1 38 100zM62 100A13 13 0 0 1 88 100z" fill="#414C1B"></path></svg>
+</header>
+<section style="max-width: 1100px; margin: 0 auto; padding: 110px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 36px 60px; justify-content: space-between; align-items: center"><p style="margin: 0; flex: 1 1 440px; font-family: Forum, serif; font-size: clamp(31px, 4vw, 50px); line-height: 1.18">Bereme se! Přijeďte s námi obědvat, odpočívat, hrát hry a tancovat.</p><a href="#prijdu" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 32px; background: #7A5C6B; color: #FFFBF4; text-decoration: none; font-weight: 600">Potvrdit účast</a></section>
+<section><div style="max-width: 1100px; margin: 0 auto; padding: 0 24px 36px; box-sizing: border-box"><h2 style="margin: 0; font-family: Forum, serif; font-weight: 400; font-size: clamp(40px, 5vw, 62px); line-height: 1.05">Den po kouscích</h2><p style="margin: 10px 0 0">Zatím hodně nanečisto, časy ještě doladíme.</p></div>
+<div class="dl">
+<div class="c" style="background: #E9D6B5"><span>10–11 h</span><span>Příjezd</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#C5AEB9"></path><path d="M50 22L78 50L50 78L22 50z" fill="#7A5C6B"></path><circle cx="50" cy="50" r="8" fill="#F5EFE3"></circle></svg><div class="c" style="background: #7A5C6B; color: #FFFBF4"><span>12 h</span><span>Obřad</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 0H50A50 50 0 0 1 0 50zM100 0V50A50 50 0 0 1 50 0zM100 100H50A50 50 0 0 1 100 50zM0 100V50A50 50 0 0 1 50 100z" fill="#987989"></path><circle cx="50" cy="50" r="13" fill="#414C1B"></circle></svg><div class="c" style="background: #E9D6B5"><span>13 h</span><span>Oběd</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 50A25 25 0 0 1 50 50zM50 50A25 25 0 0 1 100 50zM0 100A25 25 0 0 1 50 100zM50 100A25 25 0 0 1 100 100z" fill="#B98F62"></path><path d="M12 50A13 13 0 0 1 38 50zM62 50A13 13 0 0 1 88 50zM12 100A13 13 0 0 1 38 100zM62 100A13 13 0 0 1 88 100z" fill="#E9D6B5"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#7A5C6B"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#F5EFE3"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#E9D6B5"></path></svg><div class="c" style="background: #B4BF98"><span>potom</span><span>Poobědová siesta</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#E8E4E3"></rect><path d="M0 50A25 25 0 0 1 50 50zM50 50A25 25 0 0 1 100 50zM0 100A25 25 0 0 1 50 100zM50 100A25 25 0 0 1 100 100z" fill="#8E9C6C"></path><path d="M12 50A13 13 0 0 1 38 50zM62 50A13 13 0 0 1 88 50zM12 100A13 13 0 0 1 38 100zM62 100A13 13 0 0 1 88 100z" fill="#414C1B"></path></svg><div class="c" style="background: #E9D6B5"><span>odpoledne</span><span>Hry</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#E9D6B5"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#66743B"></path><path d="M50 22L78 50L50 78L22 50z" fill="#F5EFE3"></path><circle cx="50" cy="50" r="8" fill="#E9D6B5"></circle></svg><div class="c" style="background: #B4BF98"><span>18 h</span><span>Grilování a večeře</span></div>
+<div class="v"><img src="../assets/f-terasa.jpg" alt="Simona a Antonie sedí na terase" style="object-position: 50% 78%"></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#B4BF98"></rect><path d="M0 0H50A50 50 0 0 1 0 50zM100 0V50A50 50 0 0 1 50 0zM100 100H50A50 50 0 0 1 100 50zM0 100V50A50 50 0 0 1 50 100z" fill="#F5EFE3"></path><circle cx="50" cy="50" r="13" fill="#7A5C6B"></circle></svg><div class="c" style="background: #414C1B; color: #F8F2E6"><span>večer</span><span>Party</span></div><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#D8DDC6"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#66743B"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#B98F62"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#C5AEB9"></path><path d="M50 22L78 50L50 78L22 50z" fill="#7A5C6B"></path><circle cx="50" cy="50" r="8" fill="#F5EFE3"></circle></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 50A25 25 0 0 1 50 50zM50 50A25 25 0 0 1 100 50zM0 100A25 25 0 0 1 50 100zM50 100A25 25 0 0 1 100 100z" fill="#B98F62"></path><path d="M12 50A13 13 0 0 1 38 50zM62 50A13 13 0 0 1 88 50zM12 100A13 13 0 0 1 38 100zM62 100A13 13 0 0 1 88 100z" fill="#E9D6B5"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#7A5C6B"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#F5EFE3"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#E9D6B5"></path></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#E9D6B5"></rect><path d="M50 0L100 50L50 100L0 50z" fill="#66743B"></path><path d="M50 22L78 50L50 78L22 50z" fill="#F5EFE3"></path><circle cx="50" cy="50" r="8" fill="#E9D6B5"></circle></svg><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#F5EFE3"></rect><path d="M0 0H50A50 50 0 0 1 0 50zM100 0V50A50 50 0 0 1 50 0zM100 100H50A50 50 0 0 1 100 50zM0 100V50A50 50 0 0 1 50 100z" fill="#987989"></path><circle cx="50" cy="50" r="13" fill="#414C1B"></circle></svg><div class="mo"><svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" fill="#D8DDC6"></rect><path d="M50 50C20 44 8 20 8 8C20 8 44 20 50 50zM50 50C56 20 80 8 92 8C92 20 80 44 50 50zM50 50C80 56 92 80 92 92C80 92 56 80 50 50zM50 50C44 80 20 92 8 92C8 80 20 56 50 50z" fill="#66743B"></path><path d="M50 14L56 24L50 34L44 24zM86 50L76 56L66 50L76 44zM50 86L44 76L50 66L56 76zM14 50L24 44L34 50L24 56z" fill="#B98F62"></path></svg></div>
+</div></section>
+<section class="dv" style="max-width: 1100px; margin: 0 auto; padding: 110px 24px; box-sizing: border-box">
+<div><h2 style="margin: 0 0 12px; font-family: Forum, serif; font-weight: 400; font-size: 42px; line-height: 1.1">Kde</h2><p style="margin: 0 0 8px">Villa Fresco, Čeradice nad Loučnou 1, 534 01. Z Pardubic 20 minut, z Hradce Králové půl hodiny, z Prahy hodina po D11 (exit Dašice).</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Fresco+%C4%8Ceradice+nad+Lou%C4%8Dnou+1" style="display: inline-block; padding: 10px 0">Otevřít mapu</a></div>
+<div><h2 style="margin: 0 0 12px; font-family: Forum, serif; font-weight: 400; font-size: 42px; line-height: 1.1">Dary</h2><p style="margin: 0">Nejvíc nás potěší, že přijedete. Pokud nám chcete něco dát, budeme rády za peníze na rodinu, dům, líbánky a tak dál.</p></div></section>
+<section id="prijdu" style="background: #D9DEC8; padding: 110px 20px 120px"><div style="max-width: 700px; margin: 0 auto; --line: #8C9468; --on: #7A5C6B; --onink: #FFFBF4; --r: 0px; --lf: 400 25px/1.2 Forum, serif; --bf: 600 17px/1 Mulish, sans-serif">
+<h2 style="margin: 0 0 10px; font-family: Forum, serif; font-weight: 400; font-size: clamp(56px, 7.4vw, 94px); line-height: 1">Přijedete?</h2><p style="margin: 0 0 50px">Každý dospělý prosím vyplní formulář sám za sebe.</p><form class="rsvp" data-rsvp>
+<div class="dva">
+<label class="pole"><span>Jméno</span><input type="text" name="jmeno" autocomplete="given-name" maxlength="80" required></label>
+<label class="pole"><span>Příjmení</span><input type="text" name="prijmeni" autocomplete="family-name" maxlength="80" required></label>
+</div>
+<fieldset><legend>Účast</legend><div class="volby">
+<label><input type="radio" name="ucast" value="ano" required>Ano, přijedu</label>
+<label><input type="radio" name="ucast" value="ne">Bohužel nemůžu</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kolik dětí vezmete s sebou</legend><div class="volby">
+<label><input type="radio" name="deti" value="0" checked>0</label>
+<label><input type="radio" name="deti" value="1">1</label>
+<label><input type="radio" name="deti" value="2">2</label>
+<label><input type="radio" name="deti" value="3">3</label>
+<label><input type="radio" name="deti" value="4">4</label>
+<label><input type="radio" name="deti" value="5">5</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kde budete spát</legend><div class="volby">
+<label><input type="radio" name="spani" value="postel">V posteli</label>
+<label><input type="radio" name="spani" value="stan">Ve vlastním stanu</label>
+<label><input type="radio" name="spani" value="nespim">Nezůstanu na noc</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Jídlo</legend><div class="volby">
+<label><input type="radio" name="jidlo" value="vse" checked>Jím všechno</label>
+<label><input type="radio" name="jidlo" value="vegetarian">Vegetariánsky</label>
+</div></fieldset>
+<label class="pole jen-ano"><span>Alergie (vaše i dětí)</span><textarea name="alergie" rows="2" maxlength="1000"></textarea></label>
+<button type="submit">Odeslat odpověď</button>
+<p class="rsvp-stav" role="status"></p>
+</form></div></section>
+</div>
+<script src="../assets/formular.js" defer></script>
+</body>
+</html>

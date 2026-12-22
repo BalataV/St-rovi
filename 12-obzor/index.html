@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Simona + Antonie, 12. 6. 2027</title>
+<meta name="description" content="Svatba ve Villa Fresco, 12. června 2027. Tady nám dáte vědět, jestli přijedete.">
+<meta property="og:title" content="Simona + Antonie, 12. 6. 2027">
+<meta property="og:description" content="Svatba ve Villa Fresco. Dejte nám vědět, jestli přijedete.">
+<meta name="theme-color" content="#F1EFEA">
+<link rel="icon" href="../assets/ikona.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Manrope';font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/manrope-latin-ext-300-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/manrope-latin-300-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/manrope-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/manrope-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/manrope-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/manrope-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+body{margin:0;background:#F1EFEA}
+a{color:#414C1B}a:hover{color:#7A5C6B}
+.rsvp{display:grid;gap:30px;text-align:left}
+.rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.rsvp legend,.rsvp .pole>span{display:block;padding:0;margin-bottom:10px;font:var(--lf)}
+.rsvp .dva{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px}
+.rsvp input[type=text],.rsvp textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:18px;color:inherit;background:var(--field,transparent);border:0;border-bottom:1.5px solid var(--line);border-radius:0;padding:10px var(--px,0);min-height:48px}
+.rsvp .volby{display:flex;flex-wrap:wrap;gap:10px}
+.rsvp .volby label{position:relative;display:flex;align-items:center;justify-content:center;min-width:14px;min-height:46px;padding:0 18px;border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer}
+.rsvp .volby input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.rsvp .volby label:has(input:checked){background:var(--on);border-color:var(--on);color:var(--onink)}
+.rsvp :focus-visible,.rsvp label:has(:focus-visible){outline:2px solid var(--on);outline-offset:3px}
+.rsvp button{font:var(--bf);color:var(--onink);background:var(--on);border:0;border-radius:var(--r);min-height:54px;padding:0 34px;cursor:pointer;justify-self:start}
+.rsvp:has([value=ne]:checked) .jen-ano{display:none}
+.rsvp-stav{margin:0;min-height:1.5em}
+@media (max-width:480px){.rsvp .volby{gap:7px}.rsvp .volby label{padding:0 14px}}
+.pas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:0 12px;position:relative}
+.pas img{display:block;width:100%;height:clamp(420px,46vw,680px);object-fit:cover;object-position:50% 42%}
+.osa{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid #7A5C6B}
+.osa li{padding:26px 14px 0 0;position:relative;font-size:22px;line-height:1.3}
+.osa li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:#7A5C6B}
+.osa span{display:block;font-size:17px;margin-bottom:4px}
+.dv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:60px 72px}
+@media (max-width:800px){.pas{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:0 6px}.pas img{height:390px}.pas img:nth-child(n+4){display:none}.osa{grid-template-columns:1fr;border-top:0;border-left:2px solid #7A5C6B;margin-left:8px}.osa li{padding:0 0 26px 28px}.osa li:before{top:7px;left:-8px}}
+</style>
+</head>
+<body>
+<div style="background: #F1EFEA; color: #414C1B; font-family: Manrope, 'Segoe UI', sans-serif; font-weight: 400; font-size: 17px; line-height: 1.7">
+<header style="padding: 12px 0 0">
+<div class="pas"><img src="../assets/f-h1.jpg" alt="Simona a Antonie nad mořem"><img src="../assets/f-h2.jpg" alt="Simona a Antonie jdou po pláži za ruku"><img src="../assets/f-h3.jpg" alt="Simona a Antonie před kopcovitou krajinou"><img src="../assets/f-h4.jpg" alt="Simona a Antonie se objímají a dívají se na moře"><img src="../assets/f-h5.jpg" alt="Simona a Antonie na zdi u moře"></div>
+<div style="max-width: 1232px; margin: 0 auto; padding: 56px 24px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<h1 style="margin: 0; font-weight: 300; font-size: clamp(46px, 7.4vw, 102px); line-height: 1; letter-spacing: -0.05em">Simona <span style="white-space: nowrap">+ Antonie</span></h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.5">12. června 2027<br>Villa Fresco</p>
+</div></header>
+<section style="max-width: 1232px; margin: 0 auto; padding: 120px 24px 130px; box-sizing: border-box">
+<p style="margin: 0 0 32px; max-width: 760px; font-weight: 300; font-size: clamp(27px, 3.4vw, 44px); line-height: 1.28; letter-spacing: -0.03em">Na každé fotce jsme jinde, obzor zůstává stejný. V červnu se bereme a chceme vás mít u sebe.</p>
+<a href="#prijdu" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; background: #414C1B; color: #F6F4EF; text-decoration: none; font-weight: 600">Potvrdit účast</a>
+</section>
+<section style="background: #E2E0D2; padding: 110px 0 120px">
+<div style="max-width: 1232px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.1; letter-spacing: -0.04em">Od rána do noci</h2><p style="margin: 12px 0 80px">Zatím hodně nanečisto, časy ještě doladíme.</p>
+<ol class="osa" style="list-style: none; margin-top: 0; margin-bottom: 0; padding: 0"><li><span>10–11 h</span>Příjezd</li><li><span>12 h</span>Obřad</li><li><span>13 h</span>Oběd</li><li><span>potom</span>Poobědová siesta</li><li><span>odpoledne</span>Hry</li><li><span>18 h</span>Grilování a večeře</li><li><span>večer</span>Party</li></ol>
+</div></section>
+<section class="dv" style="max-width: 1232px; margin: 0 auto; padding: 120px 24px; box-sizing: border-box">
+<div><h2 style="margin: 0 0 14px; font-weight: 300; font-size: 36px; line-height: 1.15; letter-spacing: -0.03em">Kde</h2><p style="margin: 0 0 8px; max-width: 460px">Villa Fresco, Čeradice nad Loučnou 1, 534 01. Z Pardubic 20 minut, z Hradce Králové půl hodiny, z Prahy hodina po D11 (exit Dašice).</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Fresco+%C4%8Ceradice+nad+Lou%C4%8Dnou+1" style="display: inline-block; padding: 10px 0">Otevřít mapu</a></div>
+<div><h2 style="margin: 0 0 14px; font-weight: 300; font-size: 36px; line-height: 1.15; letter-spacing: -0.03em">Dary</h2><p style="margin: 0; max-width: 460px">Nejvíc nás potěší, že přijedete. Pokud nám chcete něco dát, budeme rády za peníze na rodinu, dům, líbánky a tak dál.</p></div>
+</section>
+<section id="prijdu" style="background: #FBFAF7; padding: 120px 0 130px"><div class="dv" style="max-width: 1232px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+<div><h2 style="margin: 0 0 14px; font-weight: 300; font-size: clamp(46px, 6vw, 80px); line-height: 1; letter-spacing: -0.05em">Přijedete?</h2><p style="margin: 0; max-width: 320px">Každý dospělý prosím vyplní formulář sám za sebe.</p></div>
+<div style="--line: #8F9276; --on: #414C1B; --onink: #FBFAF7; --r: 0px; --lf: 600 17px/1.3 Manrope, sans-serif; --bf: 600 17px/1 Manrope, sans-serif"><form class="rsvp" data-rsvp>
+<div class="dva">
+<label class="pole"><span>Jméno</span><input type="text" name="jmeno" autocomplete="given-name" maxlength="80" required></label>
+<label class="pole"><span>Příjmení</span><input type="text" name="prijmeni" autocomplete="family-name" maxlength="80" required></label>
+</div>
+<fieldset><legend>Účast</legend><div class="volby">
+<label><input type="radio" name="ucast" value="ano" required>Ano, přijedu</label>
+<label><input type="radio" name="ucast" value="ne">Bohužel nemůžu</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kolik dětí vezmete s sebou</legend><div class="volby">
+<label><input type="radio" name="deti" value="0" checked>0</label>
+<label><input type="radio" name="deti" value="1">1</label>
+<label><input type="radio" name="deti" value="2">2</label>
+<label><input type="radio" name="deti" value="3">3</label>
+<label><input type="radio" name="deti" value="4">4</label>
+<label><input type="radio" name="deti" value="5">5</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Kde budete spát</legend><div class="volby">
+<label><input type="radio" name="spani" value="postel">V posteli</label>
+<label><input type="radio" name="spani" value="stan">Ve vlastním stanu</label>
+<label><input type="radio" name="spani" value="nespim">Nezůstanu na noc</label>
+</div></fieldset>
+<fieldset class="jen-ano"><legend>Jídlo</legend><div class="volby">
+<label><input type="radio" name="jidlo" value="vse" checked>Jím všechno</label>
+<label><input type="radio" name="jidlo" value="vegetarian">Vegetariánsky</label>
+</div></fieldset>
+<label class="pole jen-ano"><span>Alergie (vaše i dětí)</span><textarea name="alergie" rows="2" maxlength="1000"></textarea></label>
+<button type="submit">Odeslat odpověď</button>
+<p class="rsvp-stav" role="status"></p>
+</form></div>
+</div></section>
+</div>
+<script src="../assets/formular.js" defer></script>
+</body>
+</html>
