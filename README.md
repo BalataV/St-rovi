@@ -1,6 +1,6 @@
 # Svatební web Simona + Antonie
 
-Statický web, žádný build. `index.html` je rozcestník třiceti návrhů, každý návrh má svoji složku.
+Statický web, žádný build. `index.html` je rozcestník čtyřiceti návrhů, každý návrh má svoji složku.
 
 ## Až bude vybráno
 Obsah `index.html` nahraďte přesměrováním na vybraný návrh, například:
@@ -15,3 +15,6 @@ Ostatní složky s návrhy pak můžete smazat. Složka `assets` musí zůstat.
 
 ## Vlastní doména
 Settings → Pages → Custom domain. Cesty v souborech jsou relativní, nic se nemění.
+
+## Mapa
+Mapa je kreslená z dat OpenStreetMap (licence ODbL), odkaz na autory pod ní musí zůstat.
