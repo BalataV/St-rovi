@@ -21,7 +21,7 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:var(--top,24px)}
 .fq details[open] summary:after{transform:rotate(225deg) translate(-3px,-3px)}
 .fq details>div{padding:0 40px 20px 0;max-width:620px}.fq details p{margin:0 0 8px}
 .ba,.li,.da{list-style:none;margin:0;padding:0}
-.ba{display:flex;flex-wrap:wrap;gap:14px}.ba li{width:84px;font-size:16px;line-height:1.3;text-align:center}.ba i{display:block;height:84px;border-radius:var(--br,50%);margin-bottom:8px}
+.ba{display:flex;flex-wrap:wrap;gap:14px}.ba li{width:84px;font-size:16px;line-height:1.3;text-align:center}.ba i{display:block;height:84px;box-sizing:border-box;border:1.5px solid rgba(90,70,45,.28);border-radius:var(--br,50%);margin-bottom:8px}
 .ko{margin:0;display:grid;gap:14px}.ko dt{font-weight:600}.ko dd{margin:0}
 .kal{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:4px 26px}.kal a{display:inline-flex;align-items:center;min-height:46px;color:inherit;text-underline-offset:5px}
 .pata{text-align:center;padding:56px 24px 110px;font-size:17px;line-height:1.6}.pata p{margin:0 auto 10px!important;max-width:520px}.pata .dk{font:var(--dk,inherit);font-size:30px;line-height:1.2;margin-bottom:18px!important}
@@ -59,11 +59,11 @@ a{color:#414C1B}a:hover{color:#7A5C6B}
 .rsvp-stav{margin:0;min-height:1.5em}
 @media (max-width:480px){.rsvp .volby{gap:7px}.rsvp .volby label{padding:0 14px}}
 body{color:#3A4520}
-.vp{font:400 19px/1.55 Outfit,'Segoe UI',sans-serif;background:#F5F1E7;--lfn:500 19px/1 Outfit,sans-serif;--qf:500 20px/1.35 Outfit,sans-serif;--dk:400 32px/1.2 Outfit,sans-serif;--lr:28px;--lb:#7A4F66}
+.vp{font:400 19px/1.55 Outfit,'Segoe UI',sans-serif;background:#E9DDCD;--lfn:500 19px/1 Outfit,sans-serif;--qf:500 20px/1.35 Outfit,sans-serif;--dk:400 32px/1.2 Outfit,sans-serif;--lr:28px;--lb:#7A4F66}
 .vp h1,.vp h2{font-weight:500;margin:0;line-height:1.04;letter-spacing:-.035em}.vp h2{font-size:clamp(34px,4.6vw,56px)}.vp h3{font:500 21px/1.3 Outfit,sans-serif;margin:0 0 3px}.vp p{margin:0 0 12px}
 .hv{--hl:#3A4520;--h1:#FFF4D6;--h2:#EBCFDB}
 .w{max-width:1120px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.vo{background:#FFFCF5;border-radius:28px;padding:clamp(22px,4vw,44px);display:grid;gap:26px}
+.vo{background:#FAF4EB;border-radius:28px;padding:clamp(22px,4vw,44px);display:grid;gap:26px}
 .vo fieldset{border:0;margin:0;padding:0;min-width:0}.vo legend{padding:0;font-weight:500;font-size:22px;margin-bottom:12px}
 .vb{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
 .vb label{position:relative;display:flex;align-items:center;gap:14px;min-height:76px;padding:6px 20px;box-sizing:border-box;border-radius:18px;background:#ECEEDF;cursor:pointer;font-size:20px;line-height:1.2}
@@ -100,7 +100,7 @@ body{color:#3A4520}
 <li data-pro="deti"><span class="k">Teď</span><div><h3>Napište, kolik dětí přijede</h3><p><span class="zk">Děti jsou vítané. Do formuláře napište, kolik jich přijede. Připravíme pro ně menší porce a koutek s hrami.</span></p></div></li>
 <li data-pro="domu"><span class="k">Týden předem</span><div><h3>Objednejte si odvoz</h3><p><span class="zk">Taxi na noc si prosím objednejte předem, po půlnoci se tu shání těžko. Ověřená čísla sem doplníme.</span></p></div></li>
 <li data-pro="stan"><span class="k">Den předem</span><div><h3>Sbalte stan</h3><p><span class="zk">Na trávě za vilou je místa dost. Vezměte si stan, spacák, karimatku a baterku. Sprcha a záchod jsou ve vile.</span></p></div></li>
-<li><span class="k">Den předem</span><div><h3>Připravte si oblečení</h3><p><span class="zk">Letní a slavnostní. Šaty, sukně, košile nebo lněný oblek. Kravata není povinná.</span> <span class="zk">Většinu dne budeme na trávě. Tenké podpatky se zaboří, nízké boty vyhrají.</span> <span class="zk">Večer bývá chladno. Hodí se svetr nebo šála.</span></p><p style="margin: 18px 0 14px"><span class="zk">Kdo chce ladit, sáhne po těchhle barvách. Bílou prosím nechte nám.</span></p><ul class="ba"><li><i style="background: #8E9C6C"></i>olivová</li><li><i style="background: #C5A9BC"></i>fialková</li><li><i style="background: #E0C49A"></i>písková</li><li><i style="background: #A9C4CC"></i>šedomodrá</li><li><i style="background: #D9A58E"></i>terakota</li></ul></div></li>
+<li><span class="k">Den předem</span><div><h3>Připravte si oblečení</h3><p><span class="zk">Letní a slavnostní. Šaty, sukně, košile nebo lněný oblek. Kravata není povinná.</span> <span class="zk">Většinu dne budeme na trávě. Tenké podpatky se zaboří, nízké boty vyhrají.</span> <span class="zk">Večer bývá chladno. Hodí se svetr nebo šála.</span></p><p style="margin: 18px 0 14px"><span class="zk">Kdo chce ladit, sáhne po těchhle barvách. Bílou prosím nechte nám.</span></p><ul class="ba"><li><i style="background: #8E9C6C"></i>olivová</li><li><i style="background: #C5A9BC"></i>fialková</li><li><i style="background: #E9DDCD"></i>šampaňsko-písková</li><li><i style="background: #A9C4CC"></i>šedomodrá</li><li><i style="background: #D9A58E"></i>terakota</li></ul></div></li>
 <li data-pro="patek"><span class="k">V pátek</span><div><h3>Podívejte se po okolí</h3><p><span class="zk">Přijedete už v pátek? Kunětická hora a zámek v Pardubicích stojí za výlet.</span> <span class="zk">Kdo chce klid, najde penzion v okolí nebo hotel v Pardubicích. Tři tipy v různých cenách sem doplníme.</span></p></div></li>
 <li data-pro="vlak"><span class="k">V sobotu ráno</span><div><h3>Vlakem do Pardubic</h3><p><span class="zk">Dojeďte do Pardubic. Od nádraží je to taxíkem asi 20 minut. Když nám napíšete čas příjezdu, zkusíme vás s někým spojit.</span></p></div></li>
 <li data-pro="auto"><span class="k">V sobotu ráno</span><div><h3>Autem až k vile</h3><p>Z Pardubic 20 minut, z Hradce Králové půl hodiny, z Prahy hodina po D11 (exit Dašice). <span class="zk">Zaparkujete přímo u vily a auto tu může zůstat do neděle.</span></p></div></li>
